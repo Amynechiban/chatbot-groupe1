@@ -1,0 +1,7 @@
+# ===== Secrets : ne JAMAIS committer =====
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+secrets/
