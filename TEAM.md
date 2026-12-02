@@ -2,8 +2,8 @@
 
 | Prénom Nom         | Rôle           | GitHub   |
 |--------------------|----------------|----------|
-| AHMED AMINE CHIBAN (chef) | Chef d'équipe | @Amynechiban |
-| Wiam Khalfi               | Moteur RAG    | @ameeeee07   |
+| AHMED AMINE CHIBAN (chef) | Chef d'équipe          | @Amynechiban      |
+| IMRANE SALFI              | AI / Backend Developer | @imrandev35000000 |
 |                           |               |              |
 |                           |               |              |
 

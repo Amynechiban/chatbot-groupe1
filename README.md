@@ -10,7 +10,7 @@ en s'appuyant uniquement sur des documents PDF (approche RAG), et cite ses sourc
 |------------|------|
 | Ahmed Amine Chiban | Chef d'équipe |
 | <Prénom Nom> | Ingestion PDF |
-| <Prénom Nom> | Moteur RAG |
+| Imrane Salfi | Moteur RAG |
 | <Prénom Nom> | Backend et données |
 | <Prénom Nom> | Frontend et déploiement |
 
