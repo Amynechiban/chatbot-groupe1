@@ -9,10 +9,10 @@ en s'appuyant uniquement sur des documents PDF (approche RAG), et cite ses sourc
 | Prénom Nom | Rôle |
 |------------|------|
 | Ahmed Amine Chiban | Chef d'équipe |
-| <Prénom Nom> | Ingestion PDF |
-| Imrane Salfi | Moteur RAG |
-| <Prénom Nom> | Backend et données |
-| <Prénom Nom> | Frontend et déploiement |
+| Reda Sahabi | Ingestion PDF |
+| Wiam Khalfi | Moteur RAG |
+| Imrane Salfi | Backend et données |
+| Doha Ait Tillase | Frontend et déploiement |
 
 Détails et pseudos GitHub : voir [TEAM.md](TEAM.md).
 
